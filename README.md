@@ -1,13 +1,22 @@
 # AI Pricing Optimizer
+
+## Published time calculator
+
+Time a price review for one item after a cost change. The example uses an editable time reduction of 12%. Measure real results in a pilot. The capabilities described under the project concept below are outside the scope of this calculator.
+
+[English](https://ziontechgroup.com/ai-pricing-optimizer/) · [Português](https://ziontechgroup.com/zion-app-network/lab/pt/ai-pricing-optimizer.html) · [Español](https://ziontechgroup.com/zion-app-network/lab/es/ai-pricing-optimizer.html) · [Français](https://ziontechgroup.com/zion-app-network/lab/fr/ai-pricing-optimizer.html) · [Deutsch](https://ziontechgroup.com/zion-app-network/lab/de/ai-pricing-optimizer.html) · [Directory](https://ziontechgroup.com/zion-app-network/projects-en.html#p-ai-pricing-optimizer)
+
+## Project concept
+
 Dynamic pricing recommendations from demand, competition and margin targets.
-Part of the [Zion Tech Group App Network](https://github.com/Zion-support/zion-app-network) — 700+ interconnected AI apps.
+Part of the [Zion Tech Group App Network](https://github.com/Zion-support/zion-app-network).
 
 - 🌐 Live: https://ziontechgroup.com/ai-pricing-optimizer/
 - 💼 Plans & pricing: https://ziontechgroup.com/en/plans/
 - 📞 Discovery call: https://ziontechgroup.com/discovery/
 - 🧰 All tools: https://ziontechgroup.com/tools/
 
-## Features
+### Proposed features
 - Competitor price tracking and repricing rules
 - Demand elasticity modeling per SKU
 - Margin guardrails and approval workflows
